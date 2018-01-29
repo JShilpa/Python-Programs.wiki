@@ -18,6 +18,7 @@
 <li> <a href="javascript:;">Heap</a></li>
 </ul>
 <li>Algorithms</li>
+<ul>
 <li> <a href="javascript:;">Sorting Algorithms</a></li>
 <ul>
 <li> <a href="javascript:;">Bubble Sort</a></li>
@@ -28,5 +29,6 @@
 <ul>
 <li> <a href="javascript:;">BFS</a></li>
 <li> <a href="javascript:;">DFS</a></li>
+</ul>
 </ul>
 </ul>
