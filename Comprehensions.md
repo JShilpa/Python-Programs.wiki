@@ -1,4 +1,4 @@
-Comprehensions are concise, syntactic constructs that allow sequences to be built from other sequences. Python 2.0 introduced list comprehensions and Python 3.0 comes with dictionary and set comprehensions.
+Comprehensions are concise, syntactic constructs that allow sequences to be built from other sequences. Python 2.0 introduced list comprehensions and Python 3.0 comes with a dictionary and set comprehensions.
 
 <div>
 
@@ -13,7 +13,7 @@ Comprehensions are concise, syntactic constructs that allow sequences to be buil
 
 ## List Comprehensions
 
-List Comprehensions provides an concise way of creating list. It creates a new list by applying expression to each element in the iterable.
+List Comprehensions provides a concise way of creating a list. It creates a new list by applying an expression to each element in the iterable.
 
 
     [ <expression> for <element> in <iterable> ]
