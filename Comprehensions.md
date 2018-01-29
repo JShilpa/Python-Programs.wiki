@@ -1,10 +1,15 @@
 Comprehensions are concise, syntactic constructs that allow sequences to be built from other sequences. Python 2.0 introduced list comprehensions and Python 3.0 comes with dictionary and set comprehensions.
 
-Table of contents
+<div>
 
-- List Comprehensions
-- Dictionary Comprehensions
-- Sets Comprehensions
+## Table of contents
+
+<ul id="">
+<li><a href="#lists-comprehensions" id="">List Comprehensions</a></li>
+<li><a href="#dictionary-comprehensions" id="">Dictionary Comprehensions</a></li>
+<li><a href="#sets-comprehensions" id="">Sets Comprehensions</a></li>
+</ul>
+</div>
 
 ## List Comprehensions
 
