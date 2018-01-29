@@ -2,6 +2,12 @@
 <li> <a href="www.google.com"> Getting Started</a></li>
 <li>Python Basics</li>
 <ul>
-<li> <a href="www.google.com">List Comprehension</a></li>
+<li> <a href="javascript:;">List Comprehension</a></li>
+</ul>
+<li>Data Structures</li>
+<ul>
+<li> <a href="javascript:;">Stacks</a></li>
+<li> <a href="javascript:;">Queue</a></li>
+<li> <a href="javascript:;">Linked List</a></li>
 </ul>
 </ul>
