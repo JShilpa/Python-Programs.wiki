@@ -2,7 +2,7 @@
 <li> <a href="wiki"> Getting Started</a></li>
 <li>Python Basics</li>
 <ul>
-<li> <a href="javascript:;">List Comprehension</a></li>
+<li> <a href="Comprehensions">Comprehensions</a></li>
 </ul>
 <li>Data Structures</li>
 <ul>
