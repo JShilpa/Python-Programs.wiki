@@ -8,9 +8,9 @@
 <ul>
 <li> <a href="javascript:;">Stacks</a></li>
 <li> <a href="javascript:;">Queue</a></li>
-<li> <a href="javascript:;">Linked List</a></li>
 <li> <a href="javascript:;">Trees</a></li>
 <li> <a href="javascript:;">Heap</a></li>
+<li> <a href="javascript:;">Linked List</a></li>
 <ul>
 <li> <a href="javascript:;">Single Linked List</a></li>
 <li> <a href="javascript:;">Circular Linked List</a></li>
